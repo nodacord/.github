@@ -1,0 +1,2 @@
+# .github
+Nodacord organization profile
